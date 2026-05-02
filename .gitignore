@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv/
+
+# Environment variables
+.env
+.env.local
+
+# Data / DB / Graph
+data/faiss_index/
+graph.html
+
+# IDE
+.vscode/
+.idea/
+
+# macOS
+.DS_Store

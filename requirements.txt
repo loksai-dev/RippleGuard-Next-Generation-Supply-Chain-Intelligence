@@ -1,0 +1,16 @@
+streamlit
+pyTigerGraph
+langchain
+langchain-groq
+langchain-community
+langchain-huggingface
+sentence-transformers
+faiss-cpu
+networkx
+pyvis
+pandas
+python-dotenv
+plotly
+fastapi
+uvicorn
+requests
